@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f6ee">
+<title>Customer Registration — Green Hero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head><body class="auth-body" data-role="customer">
+<header class="auth-header"><a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">✳</span><span class="brand-name">green<span>hero</span></span></a><a class="back-home" href="customer-login.html">← Back to customer login</a></header>
+<main class="auth-shell"><section class="auth-story"><div class="auth-story-content"><p class="auth-kicker">GREEN HERO · CUSTOMER REGISTRATION</p><h1>Rescue good food. <em>Save more.</em></h1><p class="auth-story-copy">Create your account to discover discounted surplus food from participating food partners and outlets.</p><ul class="auth-benefits"><li><span>✓</span>Browse surplus bundles</li><li><span>✓</span>Choose collection or delivery</li><li><span>✓</span>Keep your orders together</li></ul></div><div class="auth-story-foot">Green Hero Surplus Food Marketplace · Kuala Lumpur &amp; Selangor</div></section>
+<section class="auth-card-wrap"><div class="auth-card"><div class="auth-card-topline"></div><h2>Create customer account</h2><p class="auth-card-intro">Enter your details to register.</p>
+<form id="customerRegisterForm" novalidate>
+<label class="auth-field"><span>Full name</span><input name="name" required placeholder="Your full name"></label>
+<label class="auth-field"><span>Email address</span><input name="email" type="email" required placeholder="you@example.com"></label>
+<label class="auth-field"><span>Phone number</span><input name="phone" type="tel" required placeholder="e.g. 0123456789"></label>
+<label class="auth-field"><span>Password</span><input name="password" type="password" required minlength="4" placeholder="At least 4 characters"></label>
+<label class="auth-field"><span>Confirm password</span><input name="confirmPassword" type="password" required minlength="4" placeholder="Re-enter password"></label>
+<button class="auth-submit" type="submit">Create account <span aria-hidden="true">→</span></button><p class="auth-status" id="registerStatus" role="status" aria-live="polite"></p></form>
+<p class="auth-note">Prototype only. Registration details are stored in this browser session, not a live database.</p><div class="auth-role-switch"><p>Already registered? <a href="customer-login.html">Sign in</a></p></div></div></section></main>
+<script>
+(() => { const f=document.getElementById('customerRegisterForm'), out=document.getElementById('registerStatus'); f.addEventListener('submit',e=>{e.preventDefault(); const d=new FormData(f), name=String(d.get('name')).trim(), email=String(d.get('email')).trim(), phone=String(d.get('phone')).trim(), pass=String(d.get('password')), confirm=String(d.get('confirmPassword')); const fail=m=>{out.textContent=m;out.style.color='#b4472b'}; if(!name||!email||!phone||!pass||!confirm)return fail('Complete all fields.'); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return fail('Enter a valid email address.'); if(pass.length<4)return fail('Password must contain at least 4 characters.'); if(pass!==confirm)return fail('Passwords do not match.'); sessionStorage.setItem('gh_customer_profile',JSON.stringify({name,email,phone})); out.textContent='Account created for this prototype. Continue to customer login.';out.style.color='#3f6b2f'; setTimeout(()=>location.href='customer-login.html?registered=1',700); }); })();
+</script></body></html>

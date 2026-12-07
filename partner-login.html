@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6ee">
+  <title>Food partner Login — Green Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-body" data-role="partner">
+  <header class="auth-header">
+    <a class="brand" href="index.html" aria-label="Green Hero home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17.2" stroke="currentColor" stroke-width="2.4"/><path d="M20 4.5v31M4.5 20h31M9.1 9.1l21.8 21.8M30.9 9.1 9.1 30.9" stroke="currentColor" stroke-width="1.5"/><path d="M20.4 20.8c3.2-8.4 10.5-8.7 12.1-7.8-.5 7.7-5.3 12.6-11.6 11.6-3.3 4-8.7 3.9-11.2 2.8 1.2-6.8 5.8-10.1 10.7-6.6Z" fill="#D8F26A" stroke="#1D3A2B" stroke-width="1.25" stroke-linejoin="round"/></svg></span><span class="brand-name">green<span>hero</span></span></a>
+    <a class="back-home" href="index.html">← Back to Green Hero</a>
+  </header>
+  <main class="auth-shell">
+    <section class="auth-story">
+      <div class="auth-story-content">
+        <p class="auth-kicker">GREEN HERO · FOOD PARTNER ACCESS</p>
+        <h1>Your surplus can <em>go further.</em></h1>
+        <p class="auth-story-copy">Access your partner workspace to submit daily surplus listings, follow sales and review payout statements.</p>
+        <ul class="auth-benefits"><li><span>✓</span>Submit bundles for registered outlets</li><li><span>✓</span>Track quantities sold and remaining</li><li><span>✓</span>Review sales, payouts and donation consent</li></ul>
+      </div>
+      <div class="auth-story-foot">Green Hero Surplus Food Marketplace · Kuala Lumpur &amp; Selangor</div>
+    </section>
+    <section class="auth-card-wrap" aria-labelledby="login-title">
+      <div class="auth-card">
+        <div class="auth-card-topline"></div>
+        <h2 id="login-title">Sign in as food partner</h2>
+        <p class="auth-card-intro">Enter your account details to continue to your workspace.</p>
+        <form class="role-login-form" novalidate data-role="partner">
+          <label class="auth-field"><span>Email address</span><input type="email" name="email" placeholder="you@example.com" autocomplete="username" required></label>
+          <label class="auth-field"><span>Password</span><span class="auth-input-wrap"><input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required minlength="4"><button class="password-toggle" type="button" aria-label="Show password">Show</button></span></label>
+          <div class="auth-options"><label class="remember-label"><input type="checkbox" name="remember"> Remember me</label><button type="button" class="auth-text-button forgot-password">Forgot password?</button></div>
+          <button class="auth-submit" type="submit">Continue to Food partner workspace <span aria-hidden="true">→</span></button>
+          <p class="auth-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-note">Prototype access only. This demo does not verify credentials or connect to a live account.</p>
+        <div class="auth-role-switch"><p>Other workspaces</p><div class="auth-role-links"><a href="customer-login.html">Customer</a><a href="partner-login.html" aria-current="page">Food partner</a><a href="admin-login.html">Admin</a><a href="founder-login.html">Founder</a></div></div>
+      </div>
+    </section>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>

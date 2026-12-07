@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6ee">
+  <meta name="description" content="Discover discounted surplus food from Green Hero's local food partners across Kuala Lumpur and Selangor.">
+  <title>Green Hero — Give Good Food Another Chance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Green Hero home">
+      
+      <span class="brand-name">green<span>hero</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#discover">Discover food</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#partners">For food partners</a>
+      <a href="#impact">Our impact</a>
+    </nav>
+
+    <div class="header-actions">
+      <details class="portal-menu">
+        <summary class="portal-menu-trigger">Portal login <span aria-hidden="true">⌄</span></summary>
+        <div class="portal-menu-panel">
+          <p class="portal-menu-heading">Choose your workspace</p>
+          <a href="customer-login.html"><span class="portal-mark">C</span><span><strong>Customer</strong><small>Discover and manage orders</small></span></a>
+          <a href="partner-login.html"><span class="portal-mark">P</span><span><strong>Food partner</strong><small>Manage listings and payouts</small></span></a>
+          <a href="admin-login.html"><span class="portal-mark">A</span><span><strong>Admin</strong><small>Manage marketplace operations</small></span></a>
+          <a href="founder-login.html"><span class="portal-mark">F</span><span><strong>Founder</strong><small>View marketplace performance</small></span></a>
+        </div>
+      </details>
+      <a class="button button-dark button-small" href="#discover">Explore bundles <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE GOOD FOOD CIRCLE</p>
+        <h1 id="hero-title">Tonight's good food<br><em>deserves another chance.</em></h1>
+        <p class="hero-description">Find end-of-day food bundles from neighbourhood cafés, bakeries, restaurants and grocers — at friendlier prices, with less going to waste.</p>
+        <div class="hero-ctas">
+          <a class="button button-dark" href="#discover">Find rescued food <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#partners">I have surplus food</a>
+        </div>
+        <div class="hero-notes">
+          <span><i class="note-check" aria-hidden="true">✓</i> Discounted bundles</span>
+          <span><i class="note-check" aria-hidden="true">✓</i> Self-collection or delivery</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Fresh food prepared for rescue">
+        <div class="hero-photo-main">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1100&q=85" alt="Freshly baked bread and pastries on a bakery counter" fetchpriority="high">
+          <div class="photo-caption"><span class="caption-kicker">A little less waste</span><strong>A lot more good.</strong></div>
+        </div>
+        <div class="hero-photo-small">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=85" alt="Colourful fresh salad bowl">
+        </div>
+        <div class="rescue-sticker"><span class="sticker-spark" aria-hidden="true">✳</span><strong>RESCUE<br>GOOD FOOD</strong><small>MAKE IT COUNT</small></div>
+        <div class="hero-location"><span class="pin-icon" aria-hidden="true">⌖</span><span><small>STARTING IN</small><strong>Kuala Lumpur &amp; Selangor</strong></span></div>
+      </div>
+
+      <div class="hero-bottom-rule" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="quick-points" aria-label="Green Hero benefits">
+      <div class="quick-point"><span class="quick-icon">01</span><div><strong>Good food, rescued</strong><small>Surplus bundles from local outlets</small></div></div>
+      <div class="quick-point"><span class="quick-icon">02</span><div><strong>Better value</strong><small>Enjoy food at discounted prices</small></div></div>
+      <div class="quick-point"><span class="quick-icon">03</span><div><strong>More ways to receive</strong><small>Collect at the outlet or choose delivery</small></div></div>
+    </section>
+
+    <section class="discover-section section-wrap" id="discover">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> A GOOD FIND IS CLOSE BY</p>
+          <h2>What's good <em>tonight?</em></h2>
+          <p class="section-intro">A preview of the kinds of surplus bundles you can discover on Green Hero.</p>
+        </div>
+        <div class="listing-note">Sample listings for prototype</div>
+      </div>
+
+      <div class="discovery-tools">
+        <label class="search-box" for="foodSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="foodSearch" type="search" placeholder="Search bundles or outlets" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter sample food listings">
+          <button class="filter-chip active" data-filter="all" aria-pressed="true">All bundles</button>
+          <button class="filter-chip" data-filter="bakery" aria-pressed="false">Bakery</button>
+          <button class="filter-chip" data-filter="meals" aria-pressed="false">Ready meals</button>
+          <button class="filter-chip" data-filter="groceries" aria-pressed="false">Groceries</button>
+        </div>
+      </div>
+
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-category="bakery" data-search="bakery saver box pastries bread butter croissant kuala lumpur">
+          <div class="food-image food-image-one">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=82" alt="Assorted bread and pastries" loading="lazy">
+            <span class="food-category">BAKERY</span>
+            <span class="food-save">Sample bundle</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-meta"><span>Neighbourhood bakery</span><span class="food-distance">Kuala Lumpur</span></div>
+            <h3>Bakery Saver Box</h3>
+            <p>Assorted breads and pastries from the day's bake.</p>
+            <div class="food-card-bottom"><span class="food-price">Sample price <strong>RM 12.00</strong></span><a href="#how-it-works" class="round-arrow" aria-label="How to get Bakery Saver Box">↗</a></div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="meals" data-search="ready meal lunch rice bowl chicken vegetables selangor">
+          <div class="food-image food-image-two">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=82" alt="Fresh prepared meal bowl" loading="lazy">
+            <span class="food-category">READY MEALS</span>
+            <span class="food-save">Sample bundle</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-meta"><span>Local café</span><span class="food-distance">Petaling Jaya</span></div>
+            <h3>Fresh Meal Bundle</h3>
+            <p>A mix of ready-to-enjoy meals and sides.</p>
+            <div class="food-card-bottom"><span class="food-price">Sample price <strong>RM 10.00</strong></span><a href="#how-it-works" class="round-arrow" aria-label="How to get Fresh Meal Bundle">↗</a></div>
+          </div>
+        </article>
+
+        <article class="food-card" data-category="groceries" data-search="grocery fresh produce vegetables greens market selangor">
+          <div class="food-image food-image-three">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=82" alt="Fresh vegetables and produce at a market" loading="lazy">
+            <span class="food-category">GROCERIES</span>
+            <span class="food-save">Sample bundle</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-meta"><span>Neighbourhood grocer</span><span class="food-distance">Shah Alam</span></div>
+            <h3>Market Fresh Mix</h3>
+            <p>A rotating selection of fresh produce available that day.</p>
+            <div class="food-card-bottom"><span class="food-price">Sample price <strong>RM 9.50</strong></span><a href="#how-it-works" class="round-arrow" aria-label="How to get Market Fresh Mix">↗</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No matching sample bundles. Try another search or category.</p>
+      <p class="sample-disclaimer">Note: Bundle names, outlets and prices above are illustrative prototype content, not live offers.</p>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-wrap how-layout">
+        <div class="how-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> SIMPLE FROM START TO FINISH</p>
+          <h2>Rescue food in <em>three steps.</em></h2>
+          <p>Green Hero makes it easier to find surplus food and helps local food businesses reduce what goes unsold.</p>
+          <a class="inline-link" href="#discover">Explore sample bundles <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="steps-list">
+          <article class="step-item">
+            <span class="step-number">01</span>
+            <div class="step-icon" aria-hidden="true">⌕</div>
+            <div><h3>Discover a bundle</h3><p>Browse listings from participating food partners and choose an available bundle at your preferred outlet.</p></div>
+          </article>
+          <article class="step-item">
+            <span class="step-number">02</span>
+            <div class="step-icon" aria-hidden="true">↗</div>
+            <div><h3>Place your order</h3><p>Select self-collection or delivery, then transfer payment and upload your screenshot for Admin verification.</p></div>
+          </article>
+          <article class="step-item">
+            <span class="step-number">03</span>
+            <div class="step-icon" aria-hidden="true">✓</div>
+            <div><h3>Enjoy, don't waste</h3><p>Collect your order from the outlet. For delivery, the Admin quotes the fee and books a third-party ride after payment is received.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="partner-section section-wrap" id="partners">
+      <div class="partner-card">
+        <div class="partner-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> FOR CAFÉS, BAKERIES &amp; FOOD BUSINESSES</p>
+          <h2>Surplus at the end of the day? <em>Make it matter.</em></h2>
+          <p>Turn edible surplus into an opportunity. List your available bundles, reach new customers and keep more good food in circulation.</p>
+          <a class="button button-light" href="#how-it-works">See how the marketplace works <span aria-hidden="true">↗</span></a>
+          <small class="partner-note">Partner registration and account screens are outside this front-page prototype.</small>
+        </div>
+        <div class="partner-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1000&q=85" alt="" loading="lazy">
+          <div class="partner-stamp"><span>GOOD FOOD</span><strong>GOES<br>FURTHER</strong><span>WITH GREEN HERO</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact-section" id="impact">
+      <div class="section-wrap impact-layout">
+        <div class="impact-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> EVERY BUNDLE COUNTS</p>
+          <h2>Less waste.<br><em>More good.</em></h2>
+        </div>
+        <div class="impact-content">
+          <p>Green Hero brings customers and food partners together to give edible surplus food another chance. As the marketplace grows, its reports can help track food rescued, sales by partner and outlet, unsold bundles and completed donations.</p>
+          <div class="impact-tags"><span>Food rescued</span><span>Partner sales</span><span>Unsold bundles</span><span>Donations recorded</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-wrap">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17.2" stroke="currentColor" stroke-width="2.4"/><path d="M20 4.5v31M4.5 20h31M9.1 9.1l21.8 21.8M30.9 9.1 9.1 30.9" stroke="currentColor" stroke-width="1.5"/><path d="M20.4 20.8c3.2-8.4 10.5-8.7 12.1-7.8-.5 7.7-5.3 12.6-11.6 11.6-3.3 4-8.7 3.9-11.2 2.8 1.2-6.8 5.8-10.1 10.7-6.6Z" fill="#D8F26A" stroke="#1D3A2B" stroke-width="1.25" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-name">green<span>hero</span></span>
+      </a>
+      <p>Give good food another chance.</p>
+      <div class="footer-links"><a href="#discover">Discover</a><a href="#how-it-works">How it works</a><a href="#partners">For partners</a><a href="#impact">Our impact</a><a href="customer-login.html">Customer login</a><a href="partner-login.html">Partner login</a><a href="admin-login.html">Admin login</a><a href="founder-login.html">Founder login</a></div>
+    </div>
+    <div class="footer-bottom section-wrap"><span>© 2026 Green Hero Surplus Food Marketplace</span><span>Prototype homepage for academic assignment</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
